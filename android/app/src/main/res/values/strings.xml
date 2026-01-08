@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Moveit Partner</string>
+    <!-- <string name="app_name">Dev-partner-v8.2.0(1)</string> -->
+    <!-- <string name="app_name">Stage-partner-v8.2.0(1)</string> -->
+  <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyCEdwZcHigbRFSXQWhyltHm8f672YGzsJQ</string>
+</resources>

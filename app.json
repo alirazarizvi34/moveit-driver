@@ -1,0 +1,7 @@
+{
+  "name": "moveitdriver",
+  "displayName": "moveitdriver",
+  "permissions": [
+    "ACCESS_BACKGROUND_LOCATION"
+  ]
+}
